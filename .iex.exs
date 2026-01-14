@@ -79,7 +79,7 @@ end
 
 configs = {:default, :dave_thomas, :luiz_felipe}
 
-index = 2
+index = 0
 
 elem(configs, index)
 |> MyIEx.run()
