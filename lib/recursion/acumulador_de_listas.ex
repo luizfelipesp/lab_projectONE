@@ -1,4 +1,4 @@
-defmodule ProjectONE.Recursao.Acumulador do
+defmodule ProjectONE.Recursion.Acumulador do
   def sum(list) do
     do_sum(list, 0)
   end

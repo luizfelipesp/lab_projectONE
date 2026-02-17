@@ -1,6 +1,6 @@
-defmodule ProjectONE.Recursao.AcumuladorTest do
+defmodule ProjectONE.Recursion.AcumuladorTest do
   use ExUnit.Case
-  alias ProjectONE.Recursao.Acumulador
+  alias ProjectONE.Recursion.Acumulador
 
   describe "sum/1" do
     test "dado uma lista e um acumulador, retorna o total do acumulador" do

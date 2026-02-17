@@ -1,7 +1,7 @@
 defmodule Fibonacci.Test do
   use ExUnit.Case
 
-  alias ProjectONE.Recursao.Fibonacci
+  alias ProjectONE.Recursion.Fibonacci
 
   describe "fib/1" do
     test "fib n" do

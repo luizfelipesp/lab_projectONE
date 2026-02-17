@@ -1,4 +1,4 @@
-defmodule ProjectONE.Recursao.SequeciaNumerica do
+defmodule ProjectONE.Recursion.SequeciaNumerica do
   def p(0), do: 0
 
   def p(number) do
