@@ -74,6 +74,8 @@ defmodule MyIEx do
   end
 end
 
+alias ProjectONE.CodeWars.WeirdWayToSum
+
 # TO DO: Make the command iex run but with my iex file.
 # Like iex -my_flag.
 

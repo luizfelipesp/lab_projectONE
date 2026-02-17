@@ -1,4 +1,4 @@
-defmodule ProjectONE.Recursao.Verificador do
+defmodule ProjectONE.Recursion.Verificador do
   defp contains?([number | _list], number) do
     IO.puts("#{number} is in the list")
   end

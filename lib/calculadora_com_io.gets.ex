@@ -38,9 +38,3 @@ defmodule ProjectONE.IOgets.Calculadora do
     end
   end
 end
-
-# TO DO: Use regex to catch the operator
-
-alias ProjectONE.IOgets.Calculadora
-
-Calculadora.your_calculation()
